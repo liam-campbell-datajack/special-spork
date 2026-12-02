@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_file_import",
+  "source_file": "File Import.sas",
+  "source_blob_sha": "bc3bf666c643bb485453a67ab62ead88005da8de",
+  "source_commit": "9626d70d0a1d3b54c3c916c2a870be07c22fa62a",
+  "notes": "Enterprise Miner File Import node export (workspace/nodes/nodeprops data sets, emaction macro); final EM-only %em5batch call omitted"
+}

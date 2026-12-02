@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_text_parsing",
+  "source_file": "Text Parsing.sas",
+  "source_blob_sha": "46a5efe4fc58f01b3648dbbeaf8f121f38874e15",
+  "source_commit": "9626d70d0a1d3b54c3c916c2a870be07c22fa62a",
+  "notes": "Enterprise Miner Text Parsing node export (stop list, multi-word terms, synonyms data sets); final EM-only %em5batch call omitted; obs capped at 100"
+}
